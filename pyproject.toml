@@ -1,0 +1,20 @@
+[project]
+name = "py-morph"
+version = "0.1.0"
+description = "Одна строка — любой формат: JSON ↔ Pydantic ↔ Pandas ↔ dict"
+authors = [{name = "Твоё Имя", email = "ты@example.com"}]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.9"
+
+dependencies = [
+    "pydantic>=2.5",
+    "pandas>=1.5",
+]
+
+[project.urls]
+Homepage = "https://github.com/твой-ник/py-morph"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
